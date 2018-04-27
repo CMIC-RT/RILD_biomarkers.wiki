@@ -20,12 +20,12 @@ Work in progress.
 
 The primary motivation for this website is to make publicly available a comprehensive database of pairs of CT images before and after RT treatment to test implementation of methods to quantify RILD.
 
-Data for two virtual phantom, as well as benchmarked results of the biomarkers are available.
+Data for two virtual phantom, as well as benchmarked results of the biomarkers are available [here](https://www.dropbox.com/sh/2riwt5qyj14yav3/AAD9RR8KdfXS-EQjmc-HEZ38a?dl=0).
  
 
 # **Online manuals**
 
-PDF tutorials can be found in the Downloads folder after checking out the project, or you can download them directly here:
+PDF tutorials can be found in the Downloads folder after checking out the project, or you can download them directly here.
 
 Benchmark values of biomarkers on phantom data
 
