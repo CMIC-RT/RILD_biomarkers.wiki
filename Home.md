@@ -5,32 +5,32 @@ The material provided is intended for research purposes only. It is not intended
 While we are happy for you to make use of the code and benchmarking data, please be aware that it is not designed or intended for general use and we can provide only limited support.
 
 
-**Project updates**
+# **Project updates**
 
 We are working to provide additional reference datasets and software utilities. 
 Please check back, as we will continually update this site as additional content becomes available.
 
 
-**Image analysis pipelines**
+# **Image analysis pipelines**
 
 Work in progress.
 
 
-**Benchmarking data**
+# **Benchmarking data**
 
 The primary motivation for this website is to make publicly available a comprehensive database of pairs of CT images before and after RT treatment to test implementation of methods to quantify RILD.
 
 Data for two virtual phantom, as well as benchmarked results of the biomarkers are available.
  
 
-**Online manuals**
+# **Online manuals**
 
 PDF tutorials can be found in the Downloads folder after checking out the project, or you can download them directly here:
 
 Benchmark values of biomarkers on phantom data
 
 
-**Suggested software tools:**
+# **Suggested software tools:**
 
 Matlab version R2010b or later
 
@@ -52,17 +52,17 @@ Matlab version R2010b or later
 
 
 
-**License**
+# **License**
 
 
 
-**Related publications**
+# **Related publications**
 
-C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj, “Long term radiological features of radiation-induced lung damage,” Radiother. Oncol. 126 (2), 300-306 (2018).
+[C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj, “Long term radiological features of radiation-induced lung damage,” Radiother. Oncol. 126 (2), 300-306 (2018)](https://doi.org/10.1016/j.radonc.2017.11.003)
 
 Veiga et al 2018, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, Int J Radiat Oncol Biol Phys. _under revision_ (2018)
 
-**Contact Us:**
+# **Contact Us:**
 
 If you have any queries, do not hesitate to contact us at
 
