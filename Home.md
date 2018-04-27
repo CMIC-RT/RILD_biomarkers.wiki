@@ -1,0 +1,79 @@
+The RILD biomarkers project consists of set of image analysis tools to quantify radiation-induced lung damage (RILD) for academic research use.
+
+The material provided is intended for research purposes only. It is not intended for clinical use.
+
+While we are happy for you to make use of the code and benchmarking data, please be aware that it is not designed or intended for general use and we can provide only limited support.
+
+
+**Project updates**
+
+We are working to provide additional reference datasets and software utilities. 
+Please check back, as we will continually update this site as additional content becomes available.
+
+
+**Image analysis pipelines**
+
+Work in progress.
+
+
+**Benchmarking data**
+
+The primary motivation for this website is to make publicly available a comprehensive database of pairs of CT images before and after RT treatment to test implementation of methods to quantify RILD.
+
+Data for two virtual phantom, as well as benchmarked results of the biomarkers are available.
+ 
+
+**Online manuals**
+
+PDF tutorials can be found in the Downloads folder after checking out the project, or you can download them directly here:
+
+Benchmark values of biomarkers on phantom data
+
+
+**Suggested software tools:**
+
+Matlab version R2010b or later
+
+* The Matlab Image Processing Toolbox
+
+* C++ compiler
+
+* [Tool for .nii images](https://uk.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image)
+
+* [Gaussian/Mean curvature](https://uk.mathworks.com/matlabcentral/fileexchange/11168-surface-curvature)
+
+* [Distance maps for anisotropic images](https://uk.mathworks.com/matlabcentral/fileexchange/15455-3d-euclidean-distance-transform-for-variable-data-aspect-ratio)
+
+[NiftyReg](https://sourceforge.net/projects/niftyreg/) 
+
+[Pulmonary Toolkit](https://github.com/tomdoel/pulmonarytoolkit/wiki/Pulmonary-Toolkit)
+
+[ITK Snap](http://www.itksnap.org/pmwiki/pmwiki.php)
+
+
+
+**License**
+
+
+
+**Related publications**
+
+C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj, “Long term radiological features of radiation-induced lung damage,” Radiother. Oncol. 126 (2), 300-306 (2018).
+
+Veiga et al 2018, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, Int J Radiat Oncol Biol Phys. _under revision_ (2018)
+
+**Contact Us:**
+
+If you have any queries, do not hesitate to contact us at
+
+Dr Catarina Veiga
+
+Research Associate
+
+Centre for Medical Image Computing
+
+Department of Medical Physics & Biomedical Engineering
+
+3rd floor, Front Engineering Building, Malet Place, London WC1E 6BT
+
+E-mail: c.veiga@ucl.ac.uk
