@@ -75,7 +75,7 @@ C Veiga, D Landau, A Devaraj, T Doel, D Hawkes, and JR McClelland, “Quantifica
 
 C Veiga, D Landau, A Devaraj, T Doel, D Hawkes, and JR McClelland, “EP-1712: Quantification of radiotherapy-induced mediastinum changes using serial CT imaging,” [Radiother. Oncol. 123(S1):S938-S939 (2017)](http://dx.doi.org/10.1016/S0167-8140(17)32244-2)
 
-C Veiga, D Landau, A Devaraj, D Hawkes, and JR McClelland, “Challenges in the registration of serial CT images from lung radiotherapy patients,” Pulmonary Image Analysis Workshop of the 19th International Conference on Medical Image Computing and Computer Assisted Intervention (2016).
+C Veiga, D Landau, A Devaraj, D Hawkes, and JR McClelland, “Challenges in the registration of serial CT images from lung radiotherapy patients,” [Pulmonary Image Analysis Workshop of the 19th International Conference on Medical Image Computing and Computer Assisted Intervention (2016)](https://www.researchgate.net/publication/309385536_Challenges_in_the_registration_of_serial_CT_images_from_lung_radiotherapy_patients)
 
 
 # **Contact Us:**
