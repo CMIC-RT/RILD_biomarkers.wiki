@@ -56,6 +56,7 @@ Matlab version R2010b or later
 
 # **License**
 
+Copyright (c) 2017, University College London
 All rights reserved.
 
 # **Related publications**
