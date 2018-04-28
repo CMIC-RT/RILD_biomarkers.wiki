@@ -17,7 +17,7 @@ Prototype version of the biomarkers are available upon request.
 
 # **Benchmarking data**
 
-Data for two virtual phantom, as well as benchmarked results of the biomarkers are available upon request.
+Data for two virtual phantom, as well as benchmarked results of the biomarkers are available upon request. 
 
 [[https://github.com/CMIC-RT/RILD_biomarkers/blob/master/Documentation/phantom_data/for_github.png|alt=octocat]]
 
@@ -56,7 +56,7 @@ Matlab version R2010b or later
 
 # **License**
 
-Phantom data - all rights reserved.
+All rights reserved.
 
 # **Related publications**
 
