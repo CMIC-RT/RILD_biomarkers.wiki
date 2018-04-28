@@ -21,6 +21,8 @@ Data for two virtual phantom, as well as benchmarked results of the biomarkers a
 
 We are currently working to make publicly available a comprehensive database of pairs of CT images before and after RT treatment to test implementation of methods to quantify RILD. Please check back, as we will continually update this site as additional content becomes available.
 
+[[https://github.com/CMIC-RT/RILD_biomarkers/blob/master/Documentation/for_github.png|alt=octocat]]
+
 
 # **Online manuals**
 
