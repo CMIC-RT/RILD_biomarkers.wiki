@@ -22,7 +22,6 @@ The primary motivation for this website is to make publicly available a comprehe
 
 Data for two virtual phantom, as well as benchmarked results of the biomarkers are available upon request.
 
-![](https://imgur.com/LU5yZiH)
 
 # **Online manuals**
 
