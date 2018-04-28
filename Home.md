@@ -60,9 +60,23 @@ Matlab version R2010b or later
 
 # **Related publications**
 
-[C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj, “Long term radiological features of radiation-induced lung damage,” Radiother. Oncol. 126 (2), 300-306 (2018)](https://doi.org/10.1016/j.radonc.2017.11.003)
+**Journal publications**
 
-Veiga et al 2018, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, Int J Radiat Oncol Biol Phys. _under revision_ (2018)
+C Veiga, D Landau, A Devaraj, T Doel, J White, Y Ngai, D Hawkes, and JR McClelland, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, Int J Radiat Oncol Biol Phys. _under revision_ (2018)
+
+C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj, “Long term radiological features of radiation-induced lung damage,” [Radiother. Oncol. 126 (2), 300-306 (2018)](https://doi.org/10.1016/j.radonc.2017.11.003)
+
+
+**Conference publications**
+
+C Veiga, D Landau, A Devaraj, T Doel, D Hawkes, and JR McClelland, “MA 09.10 Toward a radiological scoring system of radiotherapy-induced lung damage,” [Journal of Thoracic Oncology 12(11):S1838 (2017)](https://doi.org/10.1016/j.jtho.2017.09.531)
+
+C Veiga, D Landau, A Devaraj, T Doel, D Hawkes, and JR McClelland, “Quantification of radiotherapy-induced diaphragmatic changes using serial CT imaging,” [Int. J. Radiat. Oncol. Biol. Phys. 99(2):S12 (2017)] (https://doi.org/10.1016/j.ijrobp.2017.06.045)
+
+C Veiga, D Landau, A Devaraj, T Doel, D Hawkes, and JR McClelland, “EP-1712: Quantification of radiotherapy-induced mediastinum changes using serial CT imaging,” [Radiother. Oncol. 123(S1):S938-S939 (2017)](http://dx.doi.org/10.1016/S0167-8140(17)32244-2)
+
+C Veiga, D Landau, A Devaraj, D Hawkes, and JR McClelland, “Challenges in the registration of serial CT images from lung radiotherapy patients,” Pulmonary Image Analysis Workshop of the 19th International Conference on Medical Image Computing and Computer Assisted Intervention (2016).
+
 
 # **Contact Us:**
 
