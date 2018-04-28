@@ -46,6 +46,10 @@ Matlab version R2010b or later
 
 * [Distance maps for anisotropic images](https://uk.mathworks.com/matlabcentral/fileexchange/15455-3d-euclidean-distance-transform-for-variable-data-aspect-ratio)
 
+* [Extrema in surfaces](https://uk.mathworks.com/matlabcentral/fileexchange/12275-extrema-m--extrema2-m)
+
+* [Smooth 2D matrices](https://uk.mathworks.com/matlabcentral/fileexchange/23287-smooth2a)
+
 [NiftyReg](https://sourceforge.net/projects/niftyreg/) 
 
 [Pulmonary Toolkit](https://github.com/tomdoel/pulmonarytoolkit/wiki/Pulmonary-Toolkit)
