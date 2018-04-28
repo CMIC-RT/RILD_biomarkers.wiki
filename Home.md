@@ -56,7 +56,7 @@ Matlab version R2010b or later
 
 # **License**
 
-
+Phantom data - all rights reserved.
 
 # **Related publications**
 
