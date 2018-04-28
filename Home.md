@@ -7,8 +7,7 @@ While we are happy for you to make use of the code and benchmarking data, please
 
 # **Project updates**
 
-We are working to provide additional reference datasets and software utilities. 
-Please check back, as we will continually update this site as additional content becomes available.
+We are working to provide additional reference datasets and software utilities. Please check back, as we will continually update this site as additional content becomes available.
 
 
 # **Image analysis pipelines**
@@ -18,9 +17,9 @@ Prototype version of the biomarkers are available upon request.
 
 # **Benchmarking data**
 
-The primary motivation for this website is to make publicly available a comprehensive database of pairs of CT images before and after RT treatment to test implementation of methods to quantify RILD.
-
 Data for two virtual phantom, as well as benchmarked results of the biomarkers are available upon request.
+
+We are currently working to make publicly available a comprehensive database of pairs of CT images before and after RT treatment to test implementation of methods to quantify RILD. Please check back, as we will continually update this site as additional content becomes available.
 
 
 # **Online manuals**
