@@ -13,14 +13,14 @@ Please check back, as we will continually update this site as additional content
 
 # **Image analysis pipelines**
 
-Work in progress.
+Prototype version of the biomarkers are available upon request.
 
 
 # **Benchmarking data**
 
 The primary motivation for this website is to make publicly available a comprehensive database of pairs of CT images before and after RT treatment to test implementation of methods to quantify RILD.
 
-Data for two virtual phantom, as well as benchmarked results of the biomarkers are available [here](https://www.dropbox.com/sh/2riwt5qyj14yav3/AAD9RR8KdfXS-EQjmc-HEZ38a?dl=0).
+Data for two virtual phantom, as well as benchmarked results of the biomarkers are available upon request.
  
 
 # **Online manuals**
@@ -64,7 +64,7 @@ Veiga et al 2018, “Novel CT-based objective imaging biomarkers of long term ra
 
 # **Contact Us:**
 
-If you have any queries, do not hesitate to contact us at
+If you would like to request data and code, or have any additional queries, please do not hesitate to contact us at:
 
 Dr Catarina Veiga
 
