@@ -71,7 +71,7 @@ C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj
 
 C Veiga, D Landau, A Devaraj, T Doel, D Hawkes, and JR McClelland, “MA 09.10 Toward a radiological scoring system of radiotherapy-induced lung damage,” [Journal of Thoracic Oncology 12(11):S1838 (2017)](https://doi.org/10.1016/j.jtho.2017.09.531)
 
-C Veiga, D Landau, A Devaraj, T Doel, D Hawkes, and JR McClelland, “Quantification of radiotherapy-induced diaphragmatic changes using serial CT imaging,” [Int. J. Radiat. Oncol. Biol. Phys. 99(2):S12 (2017)] (https://doi.org/10.1016/j.ijrobp.2017.06.045)
+C Veiga, D Landau, A Devaraj, T Doel, D Hawkes, and JR McClelland, “Quantification of radiotherapy-induced diaphragmatic changes using serial CT imaging,” [Int. J. Radiat. Oncol. Biol. Phys. 99(2):S12 (2017)](https://doi.org/10.1016/j.ijrobp.2017.06.045)
 
 C Veiga, D Landau, A Devaraj, T Doel, D Hawkes, and JR McClelland, “EP-1712: Quantification of radiotherapy-induced mediastinum changes using serial CT imaging,” [Radiother. Oncol. 123(S1):S938-S939 (2017)](http://dx.doi.org/10.1016/S0167-8140(17)32244-2)
 
