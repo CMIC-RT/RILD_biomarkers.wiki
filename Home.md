@@ -62,7 +62,7 @@ Matlab version R2010b or later
 
 **Journal publications**
 
-C Veiga, D Landau, A Devaraj, T Doel, J White, Y Ngai, D Hawkes, and JR McClelland, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, Int J Radiat Oncol Biol Phys. _under revision_ (2018)
+C Veiga, D Landau, A Devaraj, T Doel, J White, Y Ngai, DJ Hawkes, and JR McClelland, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, Int J Radiat Oncol Biol Phys. _under revision_ (2018)
 
 C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj, “Long term radiological features of radiation-induced lung damage,” [Radiother. Oncol. 126 (2), 300-306 (2018)](https://doi.org/10.1016/j.radonc.2017.11.003)
 
