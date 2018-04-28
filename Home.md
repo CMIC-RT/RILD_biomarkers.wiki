@@ -66,7 +66,7 @@ Veiga et al 2018, “Novel CT-based objective imaging biomarkers of long term ra
 
 # **Contact Us:**
 
-If you would like to request data and code, or have any additional queries, please do not hesitate to contact us at:
+If you would like to request data and code, or have any additional queries, please do not hesitate to contact us. Please include your name, institution, department and contact details on requests.
 
 Dr Catarina Veiga
 
