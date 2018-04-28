@@ -19,7 +19,7 @@ Prototype version of the biomarkers are available upon request.
 
 Data for two virtual phantom, as well as benchmarked results of the biomarkers are available upon request.
 
-[[https://github.com/CMIC-RT/RILD_biomarkers/blob/master/Documentation/for_github.png|alt=octocat]]
+[[https://github.com/CMIC-RT/RILD_biomarkers/blob/master/Documentation/phantom_data/for_github.png|alt=octocat]]
 
 We are currently working to make publicly available a comprehensive database of pairs of CT images before and after RT treatment to test implementation of methods to quantify RILD. Please check back, as we will continually update this site as additional content becomes available.
 
@@ -27,9 +27,9 @@ We are currently working to make publicly available a comprehensive database of 
 
 # **Online manuals**
 
-PDF tutorials can be found in the Downloads folder after checking out the project, or you can download them directly here.
+PDF tutorials can be found in the Downloads folder after checking out the project.
 
-Benchmark values of biomarkers on phantom data
+[Benchmark values of biomarkers on phantom data](https://github.com/CMIC-RT/RILD_biomarkers/blob/master/Documentation/phantom_data/documentation_phantom_data.pdf)
 
 
 # **Suggested software tools:**
