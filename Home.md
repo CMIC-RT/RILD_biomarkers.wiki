@@ -34,7 +34,7 @@ PDF tutorials can be found in the Downloads folder after checking out the projec
 
 # **Suggested software tools:**
 
-Matlab version R2010b or later
+Matlab version R2016a or later
 
 * The Matlab Image Processing Toolbox
 
