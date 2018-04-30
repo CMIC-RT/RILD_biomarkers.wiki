@@ -2,8 +2,6 @@ The RILD biomarkers project consists of set of image analysis tools to quantify 
 
 The material provided is intended for research purposes only. It is not intended for clinical use.
 
-While we are happy for you to make use of the code and benchmarking data, please be aware that it is not designed or intended for general use and we can provide only limited support.
-
 
 # **Project updates**
 
@@ -26,8 +24,6 @@ We are currently working to make publicly available a comprehensive database of 
 
 
 # **Online manuals**
-
-PDF tutorials can be found in the Downloads folder after checking out the project.
 
 [Benchmark values of biomarkers on phantom data](https://github.com/CMIC-RT/RILD_biomarkers/blob/master/Documentation/phantom_data/documentation_phantom_data.pdf)
 
