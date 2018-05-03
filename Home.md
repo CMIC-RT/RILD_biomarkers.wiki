@@ -1,16 +1,32 @@
 The RILD biomarkers project consists of set of image analysis tools to quantify radiation-induced lung damage (RILD) for academic research use.
 
+Our long term aim is to develop this set of biomarkers into a free open-source software that allows for automated analysis of large datasets. 
+
 The material provided is intended for research purposes only. It is not intended for clinical use.
 
 
 # **Project updates**
 
-We are working to provide additional reference datasets and software utilities. Please check back, as we will continually update this site as additional content becomes available.
+We are working to provide additional reference datasets and software utilities. Areas of planned work include:
+
+* fully automate dataset pre-processing pipelines;
+
+* making the pipelines compatible with high-performance computing;
+
+* developing benchmarking data;
+
+* devising quality assurance protocols.
+
+Please check back, as we will continually update this site as additional content becomes available.
+
+
 
 
 # **Image analysis pipelines**
 
-Prototype version of the biomarkers are available upon request.
+Prototype version of the biomarkers are available upon request. 
+
+Our current implementations of the biomarkers pipelines were written for our own research purposes and not as a self-contained software solution. It will likely require a fair amount of editing and adapting to work successfully on other datasets which may be stored and formatted in a different way. 
 
 
 # **Benchmarking data**
