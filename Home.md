@@ -4,24 +4,6 @@ Our long term aim is to develop this set of biomarkers into a free open-source s
 
 The material provided is intended for research purposes only. It is not intended for clinical use.
 
-
-# **Project updates**
-
-We are working to provide additional reference datasets and software utilities. Areas of planned work include:
-
-* fully automate dataset pre-processing pipelines;
-
-* making the pipelines compatible with high-performance computing;
-
-* developing benchmarking data;
-
-* devising quality assurance protocols.
-
-Please check back, as we will continually update this site as additional content becomes available.
-
-
-
-
 # **Image analysis pipelines**
 
 Prototype version of the biomarkers are available upon request. 
@@ -68,7 +50,19 @@ Matlab version R2016a or later
 
 [ITK Snap](http://www.itksnap.org/pmwiki/pmwiki.php)
 
+# **Project updates**
 
+We are working to provide additional reference datasets and software utilities. Areas of planned work include:
+
+* fully automate dataset pre-processing pipelines;https://github.com/CMIC-RT/RILD_biomarkers/wiki/_new
+
+* making the pipelines compatible with high-performance computing;
+
+* developing benchmarking data;
+
+* devising quality assurance protocols.
+
+Please check back, as we will continually update this site as additional content becomes available.
 
 # **License**
 
