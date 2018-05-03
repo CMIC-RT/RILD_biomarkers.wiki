@@ -54,7 +54,7 @@ Matlab version R2016a or later
 
 We are working to provide additional reference datasets and software utilities. Areas of planned work include:
 
-* fully automate dataset pre-processing pipelines;https://github.com/CMIC-RT/RILD_biomarkers/wiki/_new
+* fully automate dataset pre-processing pipelines;
 
 * making the pipelines compatible with high-performance computing;
 
@@ -64,11 +64,13 @@ We are working to provide additional reference datasets and software utilities. 
 
 Please check back, as we will continually update this site as additional content becomes available.
 
+
 # **License**
 
 Copyright (c) 2018, University College London
 
 All rights reserved.
+
 
 # **Related publications**
 
