@@ -8,8 +8,6 @@ The material provided is intended for research purposes only. It is not intended
 
 Prototype version of the biomarkers are available upon request. 
 
-Our current implementations of the biomarkers pipelines were written for our own research purposes and not as a self-contained software solution. It will likely require a fair amount of editing and adapting to work successfully on other datasets which may be stored and formatted in a different way. 
-
 
 # **Benchmarking data**
 
@@ -51,6 +49,8 @@ Matlab version R2016a or later
 [ITK Snap](http://www.itksnap.org/pmwiki/pmwiki.php)
 
 # **Project updates**
+
+Our current implementations of the biomarkers pipelines were written for our own research purposes and not as a self-contained software solution. It will likely require a fair amount of editing and adapting to work successfully on other datasets which may be stored and formatted in a different way.  
 
 We are working to provide additional reference datasets and software utilities. Areas of planned work include:
 
