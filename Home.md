@@ -6,7 +6,7 @@ The material provided is intended for research purposes only. It is not intended
 
 # **Image analysis pipelines**
 
-Prototype version of the biomarkers are available upon request. 
+Implementations of the biomarkers are available upon request. 
 
 
 # **Benchmarking data**
