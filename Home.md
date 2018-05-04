@@ -24,7 +24,7 @@ We are currently working to make publicly available a comprehensive database of 
 [Benchmark values of biomarkers on phantom data](https://github.com/CMIC-RT/RILD_biomarkers/blob/master/Documentation/phantom_data/documentation_phantom_data.pdf)
 
 
-# **Suggested software tools:**
+# **Suggested software tools**
 
 Matlab version R2016a or later
 
