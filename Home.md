@@ -76,12 +76,14 @@ All rights reserved.
 
 **Journal publications**
 
-C Veiga, D Landau, A Devaraj, T Doel, J White, Y Ngai, DJ Hawkes, and JR McClelland, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, [Int J Radiat Oncol Biol Phys. in press (2018)](https://doi.org/10.1016/j.ijrobp.2018.06.006)
+C Veiga, D Landau, A Devaraj, T Doel, J White, Y Ngai, DJ Hawkes, and JR McClelland, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, [Int J Radiat Oncol Biol Phys. 102(4):1287-1298 (2018)](https://doi.org/10.1016/j.ijrobp.2018.06.006)
 
 C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj, “Long term radiological features of radiation-induced lung damage,” [Radiother. Oncol. 126 (2), 300-306 (2018)](https://doi.org/10.1016/j.radonc.2017.11.003)
 
 
 **Conference publications**
+
+C Veiga, D Landau, A Devaraj, T Doel, Y Ngai, DJ Hawkes, and JR McClelland, “Objective CT-based imaging biomarkers of radiation-induced lung damage”, [Int J Radiat Oncol Biol Phys. 102(3):S70-71 (2018)](https://doi.org/10.1016/j.ijrobp.2018.06.191)
 
 C Veiga, D Landau, A Devaraj, T Doel, D Hawkes, and JR McClelland, “MA 09.10 Toward a radiological scoring system of radiotherapy-induced lung damage,” [Journal of Thoracic Oncology 12(11):S1838 (2017)](https://doi.org/10.1016/j.jtho.2017.09.531)
 
