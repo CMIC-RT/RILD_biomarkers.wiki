@@ -76,12 +76,17 @@ All rights reserved.
 
 **Journal publications**
 
+C Veiga, E Chandy, J Jacob, N Yip, A Szmul, D Landau, and JR McClelland, “Investigation of the temporal evolution of radiation-induced lung damage using CT imaging and pulmonary function tests” Radiother. Oncol. (accepted for publication in Radiother. Oncol.)
+
 C Veiga, D Landau, A Devaraj, T Doel, J White, Y Ngai, DJ Hawkes, and JR McClelland, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, [Int J Radiat Oncol Biol Phys. 102(4):1287-1298 (2018)](https://doi.org/10.1016/j.ijrobp.2018.06.006)
 
 C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj, “Long term radiological features of radiation-induced lung damage,” [Radiother. Oncol. 126 (2), 300-306 (2018)](https://doi.org/10.1016/j.radonc.2017.11.003)
 
-
 **Conference publications**
+
+E Chandy, J Jacob, N Yip, A Szmul, D Landau, J McClelland, and C Veiga, “The evolution of radiation-induced lung damage following dose-escalated chemo-radiotherapy,” ESTRO (Vienna, Austria, 2020). 
+
+C Veiga, J Jacob, N Yip, A Szmul, D Landau, J McClelland, “Objective imaging biomarkers to quantify the evolution of radiation-induced lung damage” ICCR (Montreal, Canada, 2019).
 
 C Veiga, D Landau, A Devaraj, T Doel, Y Ngai, DJ Hawkes, and JR McClelland, “Objective CT-based imaging biomarkers of radiation-induced lung damage”, [Int J Radiat Oncol Biol Phys. 102(3):S70-71 (2018)](https://doi.org/10.1016/j.ijrobp.2018.06.191)
 
@@ -100,7 +105,7 @@ If you would like to request data and code, or have any additional queries, plea
 
 Dr Catarina Veiga
 
-Research Associate
+Royal Academy of Engineering Research Fellow
 
 Centre for Medical Image Computing
 
