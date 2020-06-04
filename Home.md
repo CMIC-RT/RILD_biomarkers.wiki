@@ -76,11 +76,13 @@ All rights reserved.
 
 **Journal publications**
 
-C Veiga, E Chandy, J Jacob, N Yip, A Szmul, D Landau, and JR McClelland, “Investigation of the temporal evolution of radiation-induced lung damage using CT imaging and pulmonary function tests” Radiother. Oncol. (accepted for publication in Radiother. Oncol.)
+C Veiga, E Chandy, J Jacob, N Yip, A Szmul, D Landau, and JR McClelland, “Investigation of the evolution of radiation-induced lung damage using CT imaging and pulmonary function tests”, [ Radiother. Oncol. 30;148:89-96 (2020)](https://doi.org/10.1016/j.radonc.2020.03.026).
 
-C Veiga, D Landau, A Devaraj, T Doel, J White, Y Ngai, DJ Hawkes, and JR McClelland, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, [Int J Radiat Oncol Biol Phys. 102(4):1287-1298 (2018)](https://doi.org/10.1016/j.ijrobp.2018.06.006)
+C Veiga, D Landau, A Devaraj, T Doel, J White, Y Ngai, DJ Hawkes, and JR McClelland, “Novel CT-based objective imaging biomarkers of long term radiation-induced lung damage”, [Int. J. Radiat. Oncol. Biol Phys. 102(4):1287-1298 (2018)](https://doi.org/10.1016/j.ijrobp.2018.06.006).
 
-C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj, “Long term radiological features of radiation-induced lung damage,” [Radiother. Oncol. 126 (2), 300-306 (2018)](https://doi.org/10.1016/j.radonc.2017.11.003)
+C Veiga, JR McClelland, D Landau, "Response to Oymak et al," [Radiother. Oncol. 129(3):613-614 (2018) ](https://doi.org/10.1016/j.radonc.2018.06.038).
+
+C Veiga, D Landau, JR McClelland, JA Ledermann, D Hawkes, S Janes, and A Devaraj, “Long term radiological features of radiation-induced lung damage,” [Radiother. Oncol. 126 (2), 300-306 (2018)](https://doi.org/10.1016/j.radonc.2017.11.003).
 
 **Conference publications**
 
